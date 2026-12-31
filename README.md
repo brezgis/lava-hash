@@ -1,17 +1,36 @@
+<div align="center">
+
 # Lava Hash
+
+**Watch it at [hash.brezgis.com](https://hash.brezgis.com).**
+
+<img src="screenshots/demo.webp" alt="A wall of twelve glowing lava lamps with hashes scrolling along the sign below" width="100%">
+
+</div>
 
 This is a wall of twelve lava lamps that makes hashes, a small cousin of the hundred-lamp wall in Cloudflare's
 lobby. The wax in each lamp is a simplicial complex, and persistent homology draws a barcode under every lamp.
 A camera photographs the wall every half second, and the photo is stirred into a SHA-256 pool whose output
 scrolls across an LED sign.
 
-**Watch it at [hash.brezgis.com](https://hash.brezgis.com).**
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-![A wall of twelve glowing lava lamps with hashes scrolling along the sign below](screenshots/demo.webp)
+<img src="screenshots/heat.webp" alt="A lamp being clicked, after which its wax rises" width="100%">
 
-| | |
-|---|---|
-| ![A lamp being clicked, after which its wax rises](screenshots/heat.webp)<br>Click a lamp to heat it, and its wax rises. | ![The scale slider being dragged while the counts and the hash change](screenshots/scale.webp)<br>Drag the ε slider to change which beads of wax are connected. |
+Click a lamp to heat it, and its wax rises.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="screenshots/scale.webp" alt="The scale slider being dragged while the counts and the hash change" width="100%">
+
+Drag the ε slider to change which beads of wax are connected.
+
+</td>
+</tr>
+</table>
 
 Click a lamp to heat it. The ε slider sets the scale at which beads of wax count as connected, *Breathe* lets
 that scale drift slowly, and *Skeleton* draws the triangles inside the wax.
