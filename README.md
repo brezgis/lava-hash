@@ -80,3 +80,7 @@ boundary matrix over GF(2) for dimension 1.
 ## Credits
 
 The idea comes from Cloudflare's lava lamp wall and, before it, [Lavarand](https://en.wikipedia.org/wiki/Lavarand).
+
+## Licence
+
+The code is [MIT licensed](LICENSE).
